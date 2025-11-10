@@ -1,0 +1,71 @@
+# Cloudflare Pages - Exclude unnecessary files for frontend deployment
+
+# Backend Worker (deployed separately)
+worker/
+
+# Node modules (LARGE - not needed for static site)
+node_modules/
+
+# Backend Express files (not needed for Pages)
+server.js
+routes/
+models/
+middleware/
+config/
+scripts/
+
+# Package files (not needed for static site)
+package.json
+package-lock.json
+
+# Environment files
+.env
+.env.*
+.node-version
+
+# Documentation files (not needed for deployment)
+*.md
+*.txt
+ARCHITECTURE.md
+CLOUDFLARE_*.md
+DEPLOYMENT_*.md
+DEPLOY_*.md
+START_HERE_*.md
+COPY_PASTE_COMMANDS.txt
+QUICK_DEPLOY_COMMANDS.txt
+VISUAL_DEPLOYMENT_GUIDE.txt
+README_CLOUDFLARE.md
+PROJECT_SUMMARY.md
+SETUP.md
+INSTALL.txt
+HOW_TO_RUN.md
+
+# Scripts and batch files
+*.bat
+*.js.bak
+fix-env.js
+fix-env2.js
+generate-secret.js
+test-connection.js
+update-api-urls.js
+update-env.js
+
+# Git files
+.git/
+.gitignore
+.cfignore
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Development
+.vscode/
+.idea/
+
+# Wrangler config (for Workers, not Pages)
+wrangler.toml

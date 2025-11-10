@@ -1,0 +1,38 @@
+{
+  "name": "alif-online-moral-school",
+  "version": "1.0.0",
+  "description": "Daily checklist system for Madrassa students with teacher monitoring",
+  "main": "server.js",
+  "scripts": {
+    "start": "cross-env NODE_OPTIONS=--tls-min-v1.0 node server.js",
+    "start:prod": "cross-env NODE_ENV=production NODE_OPTIONS=--tls-min-v1.0 node server.js",
+    "dev": "cross-env NODE_OPTIONS=--tls-min-v1.0 nodemon server.js",
+    "init": "cross-env NODE_OPTIONS=--tls-min-v1.0 node scripts/initDatabase.js",
+    "create-teacher": "cross-env NODE_OPTIONS=--tls-min-v1.0 node scripts/createTeacher.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "update-urls": "node update-api-urls.js",
+    "deploy:prepare": "npm run update-urls && git add . && git status"
+  },
+  "keywords": [
+    "education",
+    "madrassa",
+    "checklist",
+    "moral-school"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.0.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.0.1"
+  }
+}

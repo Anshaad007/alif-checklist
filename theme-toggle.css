@@ -1,0 +1,172 @@
+/* Theme Toggle Button */
+.theme-toggle {
+    position: relative;
+    width: 64px;
+    height: 34px;
+    background: linear-gradient(135deg, var(--muted), var(--card-hover));
+    border-radius: 17px;
+    border: 2px solid var(--border);
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    padding: 0 3px;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.theme-toggle:hover {
+    border-color: var(--primary);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1), 0 0 0 3px var(--primary-light);
+}
+
+[data-theme="dark"] .theme-toggle {
+    background: linear-gradient(135deg, #1e293b, #334155);
+    border-color: var(--accent);
+}
+
+[data-theme="dark"] .theme-toggle:hover {
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3), 0 0 0 3px var(--accent-light);
+}
+
+.theme-toggle-slider {
+    position: absolute;
+    width: 28px;
+    height: 28px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+    border-radius: 50%;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2), 0 0 0 1px rgba(255, 255, 255, 0.1);
+    left: 3px;
+}
+
+[data-theme="dark"] .theme-toggle-slider {
+    transform: translateX(30px);
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+
+.theme-toggle:active .theme-toggle-slider {
+    transform: scale(0.95);
+}
+
+[data-theme="dark"] .theme-toggle:active .theme-toggle-slider {
+    transform: translateX(30px) scale(0.95);
+}
+
+.theme-toggle-icon {
+    width: 16px;
+    height: 16px;
+    color: white;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.theme-toggle-icon svg {
+    width: 100%;
+    height: 100%;
+    filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+[data-theme="dark"] .theme-toggle-icon {
+    transform: rotate(180deg);
+}
+
+.theme-toggle-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    user-select: none;
+}
+
+.theme-toggle-text {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--foreground-secondary);
+}
+
+/* Floating Theme Toggle (for pages without header) */
+.floating-theme-toggle {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1000;
+    background: linear-gradient(135deg, var(--card), var(--background-secondary));
+    border: 2px solid var(--border);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: var(--shadow-lg), 0 0 0 0 var(--primary);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    backdrop-filter: blur(10px);
+}
+
+.floating-theme-toggle:hover {
+    transform: scale(1.1) rotate(10deg);
+    box-shadow: var(--shadow-xl), 0 0 0 4px var(--primary-light);
+    border-color: var(--primary);
+}
+
+.floating-theme-toggle:active {
+    transform: scale(0.95) rotate(10deg);
+}
+
+[data-theme="dark"] .floating-theme-toggle {
+    background: linear-gradient(135deg, var(--card), var(--background-secondary));
+    border-color: var(--accent);
+}
+
+[data-theme="dark"] .floating-theme-toggle:hover {
+    box-shadow: var(--shadow-xl), 0 0 0 4px var(--accent-light);
+    border-color: var(--accent);
+}
+
+.floating-theme-toggle .theme-toggle-icon {
+    width: 28px;
+    height: 28px;
+    color: var(--foreground);
+}
+
+.floating-theme-toggle svg {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="dark"] .floating-theme-toggle svg {
+    transform: rotate(180deg);
+}
+
+/* Pulse animation for floating toggle */
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: var(--shadow-lg), 0 0 0 0 var(--primary);
+    }
+    50% {
+        box-shadow: var(--shadow-lg), 0 0 0 8px transparent;
+    }
+}
+
+.floating-theme-toggle {
+    animation: pulse 3s infinite;
+}
+
+@media (max-width: 768px) {
+    .floating-theme-toggle {
+        bottom: 1rem;
+        right: 1rem;
+        width: 48px;
+        height: 48px;
+    }
+    
+    .floating-theme-toggle svg {
+        width: 20px;
+        height: 20px;
+    }
+}

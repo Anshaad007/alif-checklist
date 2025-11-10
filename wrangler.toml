@@ -1,0 +1,29 @@
+name = "alif-checklist-api"
+main = "worker/index.js"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# Pages configuration (for frontend deployment)
+pages_build_output_dir = "."
+
+# Workers configuration
+[build]
+command = "cd worker && npm install"
+
+# Environment variables
+[vars]
+NODE_ENV = "production"
+
+# Secrets - Set these via: wrangler secret put SECRET_NAME
+# Required secrets:
+# - JWT_SECRET: Your JWT secret key (use a strong random string)
+# - MONGODB_URI: Your MongoDB Atlas connection string
+#
+# To set secrets, run:
+# wrangler secret put JWT_SECRET
+# wrangler secret put MONGODB_URI
+
+# KV Namespace for session storage (optional, for future use)
+# [[kv_namespaces]]
+# binding = "SESSIONS"
+# id = "your-kv-namespace-id"

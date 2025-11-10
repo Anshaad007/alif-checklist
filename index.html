@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALIF - Online Moral School</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="theme-toggle.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="nav-brand">
+                <img src="Screenshot_2025-11-04_235507-removebg-preview.png" alt="ALIF Logo" class="nav-logo">
+                <div class="nav-text">
+                    <h1 class="nav-title">ALIF</h1>
+                    <span class="nav-subtitle">Online Moral School</span>
+                </div>
+            </div>
+            <div class="theme-toggle" onclick="themeManager.toggle()">
+                <div class="theme-toggle-slider">
+                    <div class="theme-toggle-icon"></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="container hero-section">
+        <div class="hero-content">
+            <div class="hero-icon">
+                <img src="Screenshot_2025-11-04_235507-removebg-preview.png" alt="ALIF Logo" class="hero-logo">
+            </div>
+            <h2 class="hero-title">Daily Moral Excellence</h2>
+            <p class="hero-description">
+                A comprehensive daily checklist system for Madrassa students to track religious and moral activities.
+                Teachers can monitor progress and celebrate student achievements.
+            </p>
+            <div class="hero-features">
+                <div class="feature-item">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                    </svg>
+                    <span>Customizable Daily Activities</span>
+                </div>
+                <div class="feature-divider"></div>
+                <div class="feature-item">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    <span>Secure & Reliable</span>
+                </div>
+                <div class="feature-divider"></div>
+                <div class="feature-item">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 11H1v3h8v3l5-4-5-4v2z"></path>
+                        <path d="M22 12h-6"></path>
+                    </svg>
+                    <span>Easy to Use</span>
+                </div>
+                <div class="feature-divider"></div>
+                <div class="feature-item">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                        <polyline points="7.5 4.21 12 6.81 16.5 4.21"></polyline>
+                        <polyline points="7.5 19.79 7.5 14.6 3 12"></polyline>
+                        <polyline points="21 12 16.5 14.6 16.5 19.79"></polyline>
+                    </svg>
+                    <span>Advanced Analytics</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Role Selection Cards -->
+        <div class="role-cards">
+            <!-- Student Card -->
+            <a href="student-login.html" class="role-card">
+                <div class="card-icon student-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                </div>
+                <h3 class="card-title">Student Portal</h3>
+                <p class="card-description">
+                    Track your daily religious and moral activities. Complete your customizable daily checklist and watch your progress grow throughout the month.
+                </p>
+                <ul class="card-features">
+                    <li>Daily checklist with customizable activities</li>
+                    <li>30-day calendar view</li>
+                    <li>Detailed completion tracking</li>
+                    <li>Auto-save progress</li>
+                </ul>
+                <button class="btn btn-primary">Login as Student</button>
+            </a>
+
+            <!-- Teacher Card -->
+            <a href="teacher-login.html" class="role-card teacher-card">
+                <div class="card-icon teacher-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                </div>
+                <h3 class="card-title">Teacher Portal</h3>
+                <p class="card-description">
+                    Monitor your students' performance across classes and months. Get insights, generate reports, and celebrate achievements with your students.
+                </p>
+                <ul class="card-features">
+                    <li>Class performance overview</li>
+                    <li>Student progress tracking</li>
+                    <li>Customize checklist tasks</li>
+                    <li>CSV/Excel export</li>
+                    <li>Detailed day-by-day insights</li>
+                </ul>
+                <button class="btn btn-accent">Login as Teacher</button>
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <h3 class="footer-title">ALIF Online Moral School</h3>
+                    <p class="footer-description">
+                        Empowering Students Through Daily Excellence • Building Character Through Consistent Practice
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4 class="footer-section-title">Quick Links</h4>
+                        <ul class="footer-list">
+                            <li><a href="student-login.html" class="footer-link">Student Portal</a></li>
+                            <li><a href="teacher-login.html" class="footer-link">Teacher Portal</a></li>
+                           
+                            
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4 class="footer-section-title">Features</h4>
+                        <ul class="footer-list">
+                            <li><span class="footer-text">Customizable Activities</span></li>
+                            <li><span class="footer-text">Real-time Progress</span></li>
+                            <li><span class="footer-text">Detailed Analytics</span></li>
+                            <li><span class="footer-text">Teacher Dashboard</span></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4 class="footer-section-title">Developer</h4>
+                        <div class="developer-info">
+                            <p class="developer-name">Muhammed Anshad</p>
+                            <a href="mailto:mhdanshadkt007@gmail.com" class="developer-email">
+                                <svg class="email-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22 6 12 13 2 6"></polyline>
+                                </svg>
+                                mhdanshadkt007@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">
+                    © 2024 <a href="https://alifonlinemoralschool.com/" target="_blank" rel="noopener noreferrer" class="footer-brand-link">ALIF Online Moral School</a>. All rights reserved. • Developed with ❤️ by Muhammed Anshad
+                </p>
+                <div class="footer-links-bottom">
+                    <a href="https://alifonlinemoralschool.com/" target="_blank" rel="noopener noreferrer" class="footer-main-link">
+                        <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                        </svg>
+                        Visit ALIF Main Website
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    
+    <!-- Developer Modal -->
+    <div id="developer-modal" class="modal" style="display: none;">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">
+                    <svg class="modal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="16 18 22 12 16 6"></polyline>
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                    Developer Information
+                </h2>
+                <button class="modal-close" id="modal-close">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="developer-card">
+                    <div class="developer-avatar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <div class="developer-details">
+                        <h3 class="developer-name-large">Muhammed Anshad</h3>
+                        <p class="developer-title">Full Stack Developer</p>
+                        <div class="developer-contact">
+                            <a href="mailto:mhdanshadkt007@gmail.com" class="contact-item">
+                                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22 6 12 13 2 6"></polyline>
+                                </svg>
+                                mhdanshadkt007@gmail.com
+                            </a>
+                        </div>
+                        <div class="developer-description">
+                            <p>Passionate developer dedicated to creating meaningful educational technology solutions. Specialized in building modern web applications that make a positive impact on learning and personal development.</p>
+                        </div>
+                        <div class="developer-tech">
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">Node.js</span>
+                            <span class="tech-badge">MongoDB</span>
+                            <span class="tech-badge">Cloudflare Workers</span>
+                            <span class="tech-badge">HTML/CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="theme.js"></script>
+    <script>
+        // Developer modal functionality
+        document.getElementById('developer-btn').addEventListener('click', function() {
+            document.getElementById('developer-modal').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        });
+        
+        function closeDeveloperModal() {
+            document.getElementById('developer-modal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        document.getElementById('modal-close').addEventListener('click', closeDeveloperModal);
+        document.getElementById('modal-overlay').addEventListener('click', closeDeveloperModal);
+        
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeDeveloperModal();
+            }
+        });
+    </script>
+</body>
+</html>
